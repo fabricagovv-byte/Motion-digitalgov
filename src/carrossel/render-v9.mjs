@@ -18,12 +18,12 @@ const PARTS = {
 unico: [
   { html: `<div class="bignum cover10">5</div><div class="grow"></div><div class="kicker"><i></i>OBRAS E ENGENHARIA</div>
     <h1><em class="hero" style="font-size:250px;line-height:1">5 IDEIAS</em><span class="under" style="font-size:88px;line-height:1.05">DE SOFTWARE PARA EMPRESAS DE OBRAS E ENGENHARIA <em>NO INTERIOR.</em></span></h1>
-    <p class="punch">Cada uma em 3 páginas: a ideia, a tela do software e como funciona. Nenhuma precisa de máquina ou equipamento.</p>` },
+    <p class="punch">Para a sua empresa usar no dia a dia. Cada uma em 3 páginas: a ideia, a tela e como funciona.</p>` },
   { html: `<div class="bignum">01</div><div class="kicker"><i></i>IDEIA 01 DE 05</div>
     <h1 style="font-size:92px">LICITAÇÕES DE OBRAS <em>COM INTELIGÊNCIA</em></h1>
     <p>Tem empresa de obras? Em vez de você rodar atrás de fornecedores, eles cadastram os preços e você escolhe o melhor.</p>
     <div class="grow"></div>
-    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Montar uma proposta exige cotar dezenas de itens. Quem cota mais rápido e mais barato chega na frente.</p></div><div><small>COMO COMEÇAR</small><p>Cadastre os fornecedores da região e teste com três construtoras.</p></div></div>
+    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Montar uma proposta exige cotar dezenas de itens. Quem cota mais rápido e mais barato chega na frente.</p></div><div><small>COMO COMEÇAR</small><p>Cadastre os fornecedores com quem você já compra e mande a lista do próximo edital.</p></div></div>
     <div class="inv">PRECISA DE MÁQUINA OU EQUIPAMENTO? <b>NÃO</b></div>` },
   { cls: 'shot', html: `<div class="kicker"><i></i>IDEIA 01 · EXEMPLO DE SOFTWARE</div>
     <h1 style="font-size:84px">OS FORNECEDORES LANÇAM O PREÇO. <em>VOCÊ ESCOLHE O MELHOR.</em></h1>
@@ -34,12 +34,12 @@ unico: [
     <div class="grow"></div>
     <div class="stp"><div><b>01</b><span>Você cadastra o edital e a lista de materiais.</span></div><div><b>02</b><span>Os fornecedores da região recebem e lançam os preços.</span></div><div><b>03</b><span>O sistema marca o menor preço de cada item.</span></div><div><b>04</b><span>Você monta a proposta e envia.</span></div></div>
     <div class="grow"></div>
-    <div class="bill"><small>COMO COBRAR</small><p>Mensalidade por construtora. O fornecedor entra de graça.</p></div>` },
+    <div class="bill"><small>O QUE SUA EMPRESA GANHA</small><p>Proposta montada mais rápido, com o menor preço de cada item.</p></div>` },
   { html: `<div class="bignum">02</div><div class="kicker"><i></i>IDEIA 02 DE 05</div>
     <h1 style="font-size:104px">RADAR DE <em>EDITAIS DE OBRAS</em></h1>
     <p>Encontra os editais de obras da região, e a IA resume o objeto, o prazo e as exigências de cada um.</p>
     <div class="grow"></div>
-    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Cada prefeitura publica em um lugar, e a pequena construtora perde edital por não ver a tempo.</p></div><div><small>COMO COMEÇAR</small><p>Monitore os portais das prefeituras vizinhas e envie alertas pelo WhatsApp.</p></div></div>
+    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Cada prefeitura publica em um lugar, e a pequena construtora perde edital por não ver a tempo.</p></div><div><small>COMO COMEÇAR</small><p>Escolha as cidades onde sua empresa atua e receba os alertas pelo WhatsApp.</p></div></div>
     <div class="inv">PRECISA DE MÁQUINA OU EQUIPAMENTO? <b>NÃO</b></div>` },
   { cls: 'shot', html: `<div class="kicker"><i></i>IDEIA 02 · EXEMPLO DE SOFTWARE</div>
     <h1 style="font-size:84px">O EDITAL CHEGA. <em>A IA JÁ RESUMIU.</em></h1>
@@ -50,12 +50,12 @@ unico: [
     <div class="grow"></div>
     <div class="stp"><div><b>01</b><span>Você escolhe as cidades e o tipo de obra.</span></div><div><b>02</b><span>O sistema vigia os portais das prefeituras todo dia.</span></div><div><b>03</b><span>A IA lê o edital e resume prazos e exigências.</span></div><div><b>04</b><span>O alerta chega no seu WhatsApp.</span></div></div>
     <div class="grow"></div>
-    <div class="bill"><small>COMO COBRAR</small><p>Assinatura mensal por região monitorada.</p></div>` },
+    <div class="bill"><small>O QUE SUA EMPRESA GANHA</small><p>Nenhum edital da região passa sem você ver.</p></div>` },
   { html: `<div class="bignum">03</div><div class="kicker"><i></i>IDEIA 03 DE 05</div>
     <h1 style="font-size:104px">ORÇAMENTO DE OBRAS <em>COM IA</em></h1>
     <p>Transforma plantas e projetos em orçamento completo, com quantitativos e cronograma, em horas e não em semanas.</p>
     <div class="grow"></div>
-    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Pequenas construtoras e prefeituras raramente têm orçamentista próprio.</p></div><div><small>COMO COMEÇAR</small><p>Ofereça orçamentos avulsos para empreiteiros da região, usando tabelas de referência como o SINAPI.</p></div></div>
+    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Pequenas construtoras e prefeituras raramente têm orçamentista próprio.</p></div><div><small>COMO COMEÇAR</small><p>Na próxima obra, envie a planta e compare com o orçamento que sua empresa faria à mão.</p></div></div>
     <div class="inv">PRECISA DE MÁQUINA OU EQUIPAMENTO? <b>NÃO</b></div>` },
   { cls: 'shot', html: `<div class="kicker"><i></i>IDEIA 03 · EXEMPLO DE SOFTWARE</div>
     <h1 style="font-size:84px">ENVIE A PLANTA. <em>RECEBA O ORÇAMENTO.</em></h1>
@@ -66,12 +66,12 @@ unico: [
     <div class="grow"></div>
     <div class="stp"><div><b>01</b><span>Você envia a planta em PDF.</span></div><div><b>02</b><span>A IA levanta os quantitativos.</span></div><div><b>03</b><span>O sistema aplica os preços do SINAPI.</span></div><div><b>04</b><span>Você revisa e entrega com cronograma.</span></div></div>
     <div class="grow"></div>
-    <div class="bill"><small>COMO COBRAR</small><p>Por orçamento avulso ou plano mensal.</p></div>` },
+    <div class="bill"><small>O QUE SUA EMPRESA GANHA</small><p>Orçamento em horas, sem depender de orçamentista.</p></div>` },
   { html: `<div class="bignum">04</div><div class="kicker"><i></i>IDEIA 04 DE 05</div>
     <h1 style="font-size:92px">MEDIÇÃO E <em>CONTROLE FINANCEIRO</em></h1>
     <p>Compara o previsto com o realizado em cada etapa e gera as medições da obra para o contratante.</p>
     <div class="grow"></div>
-    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Muita obra dá prejuízo, e a empresa só descobre no fim.</p></div><div><small>COMO COMEÇAR</small><p>Comece pela planilha de medição que a empresa já usa e automatize o que ela faz à mão.</p></div></div>
+    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>Muita obra dá prejuízo, e a empresa só descobre no fim.</p></div><div><small>COMO COMEÇAR</small><p>Comece pela planilha de medição que sua empresa já usa e automatize o que hoje é feito à mão.</p></div></div>
     <div class="inv">PRECISA DE MÁQUINA OU EQUIPAMENTO? <b>NÃO</b></div>` },
   { cls: 'shot', html: `<div class="kicker"><i></i>IDEIA 04 · EXEMPLO DE SOFTWARE</div>
     <h1 style="font-size:84px">PREVISTO × REALIZADO, <em>TODO DIA.</em></h1>
@@ -82,12 +82,12 @@ unico: [
     <div class="grow"></div>
     <div class="stp"><div><b>01</b><span>Você cadastra o orçamento previsto da obra.</span></div><div><b>02</b><span>Lança as compras e os serviços executados.</span></div><div><b>03</b><span>O sistema mostra o que passou do previsto.</span></div><div><b>04</b><span>A medição sai pronta para o contratante.</span></div></div>
     <div class="grow"></div>
-    <div class="bill"><small>COMO COBRAR</small><p>Mensalidade por obra ativa.</p></div>` },
+    <div class="bill"><small>O QUE SUA EMPRESA GANHA</small><p>Você vê o prejuízo enquanto ainda dá para corrigir.</p></div>` },
   { html: `<div class="bignum">05</div><div class="kicker"><i></i>IDEIA 05 DE 05</div>
     <h1 style="font-size:104px">DIÁRIO DE OBRA <em>COM IA</em></h1>
     <p>O encarregado manda fotos e áudios pelo celular, e a IA monta o diário de obra e o relatório do dia.</p>
     <div class="grow"></div>
-    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>O diário é cobrado em obra pública e quase sempre é preenchido no improviso.</p></div><div><small>COMO COMEÇAR</small><p>Um bot de WhatsApp que recebe fotos e áudios e devolve o relatório em PDF.</p></div></div>
+    <div class="facts2"><div><small>POR QUE FUNCIONA NO INTERIOR</small><p>O diário é cobrado em obra pública e quase sempre é preenchido no improviso.</p></div><div><small>COMO COMEÇAR</small><p>Comece por uma obra: o encarregado manda fotos e áudios pelo WhatsApp.</p></div></div>
     <div class="inv">PRECISA DE MÁQUINA OU EQUIPAMENTO? <b>NÃO</b></div>` },
   { cls: 'shot', html: `<div class="kicker"><i></i>IDEIA 05 · EXEMPLO DE SOFTWARE</div>
     <h1 style="font-size:84px">FOTO E ÁUDIO ENTRAM. <em>O RELATÓRIO SAI PRONTO.</em></h1>
@@ -98,7 +98,7 @@ unico: [
     <div class="grow"></div>
     <div class="stp"><div><b>01</b><span>O encarregado manda fotos e áudios no WhatsApp.</span></div><div><b>02</b><span>A IA transcreve e organiza por etapa.</span></div><div><b>03</b><span>O diário do dia é montado sozinho.</span></div><div><b>04</b><span>O PDF vai para o cliente ou para o fiscal.</span></div></div>
     <div class="grow"></div>
-    <div class="bill"><small>COMO COBRAR</small><p>Mensalidade por obra ou por empresa.</p></div>` },
+    <div class="bill"><small>O QUE SUA EMPRESA GANHA</small><p>Diário em dia, sem ninguém preencher nada à mão.</p></div>` },
   { cls: 'end share', html: `<div class="kicker"><i></i>COMPARTILHE</div>
     <h1 style="font-size:104px;margin-bottom:28px">CONHECE ALGUÉM QUE TEM <em>EMPRESA DE OBRAS?</em></h1>
     <div class="dm"><div class="dmh"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M22 3 9.5 13.5M22 3l-7 18-5.5-7.5L2 9.5z"/></svg><span>Enviar para</span></div>

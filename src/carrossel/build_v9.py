@@ -44,11 +44,11 @@ M[10]=app('Processo · Rua São João, 88', st([('Levantamento no local','Conclu
  +'<div class="afoot"><span><i class="dot warn"></i>2 documentos pendentes</span><b class="btn">VER PRAZOS</b></div>')
 
 ideas=[
-("LICITAÇÕES DE OBRAS","COM INTELIGÊNCIA","Tem empresa de obras? Em vez de você rodar atrás de fornecedores, eles cadastram os preços e você escolhe o melhor.","Montar uma proposta exige cotar dezenas de itens. Quem cota mais rápido e mais barato chega na frente.","Cadastre os fornecedores da região e teste com três construtoras.","OS FORNECEDORES LANÇAM O PREÇO.","VOCÊ ESCOLHE O MELHOR."),
-("RADAR DE","EDITAIS DE OBRAS","Encontra os editais de obras da região, e a IA resume o objeto, o prazo e as exigências de cada um.","Cada prefeitura publica em um lugar, e a pequena construtora perde edital por não ver a tempo.","Monitore os portais das prefeituras vizinhas e envie alertas pelo WhatsApp.","O EDITAL CHEGA.","A IA JÁ RESUMIU."),
-("ORÇAMENTO DE OBRAS","COM IA","Transforma plantas e projetos em orçamento completo, com quantitativos e cronograma, em horas e não em semanas.","Pequenas construtoras e prefeituras raramente têm orçamentista próprio.","Ofereça orçamentos avulsos para empreiteiros da região, usando tabelas de referência como o SINAPI.","ENVIE A PLANTA.","RECEBA O ORÇAMENTO."),
-("MEDIÇÃO E","CONTROLE FINANCEIRO","Compara o previsto com o realizado em cada etapa e gera as medições da obra para o contratante.","Muita obra dá prejuízo, e a empresa só descobre no fim.","Comece pela planilha de medição que a empresa já usa e automatize o que ela faz à mão.","PREVISTO × REALIZADO,","TODO DIA."),
-("DIÁRIO DE OBRA","COM IA","O encarregado manda fotos e áudios pelo celular, e a IA monta o diário de obra e o relatório do dia.","O diário é cobrado em obra pública e quase sempre é preenchido no improviso.","Um bot de WhatsApp que recebe fotos e áudios e devolve o relatório em PDF.","FOTO E ÁUDIO ENTRAM.","O RELATÓRIO SAI PRONTO."),
+("LICITAÇÕES DE OBRAS","COM INTELIGÊNCIA","Tem empresa de obras? Em vez de você rodar atrás de fornecedores, eles cadastram os preços e você escolhe o melhor.","Montar uma proposta exige cotar dezenas de itens. Quem cota mais rápido e mais barato chega na frente.","Cadastre os fornecedores com quem você já compra e mande a lista do próximo edital.","OS FORNECEDORES LANÇAM O PREÇO.","VOCÊ ESCOLHE O MELHOR."),
+("RADAR DE","EDITAIS DE OBRAS","Encontra os editais de obras da região, e a IA resume o objeto, o prazo e as exigências de cada um.","Cada prefeitura publica em um lugar, e a pequena construtora perde edital por não ver a tempo.","Escolha as cidades onde sua empresa atua e receba os alertas pelo WhatsApp.","O EDITAL CHEGA.","A IA JÁ RESUMIU."),
+("ORÇAMENTO DE OBRAS","COM IA","Transforma plantas e projetos em orçamento completo, com quantitativos e cronograma, em horas e não em semanas.","Pequenas construtoras e prefeituras raramente têm orçamentista próprio.","Na próxima obra, envie a planta e compare com o orçamento que sua empresa faria à mão.","ENVIE A PLANTA.","RECEBA O ORÇAMENTO."),
+("MEDIÇÃO E","CONTROLE FINANCEIRO","Compara o previsto com o realizado em cada etapa e gera as medições da obra para o contratante.","Muita obra dá prejuízo, e a empresa só descobre no fim.","Comece pela planilha de medição que sua empresa já usa e automatize o que hoje é feito à mão.","PREVISTO × REALIZADO,","TODO DIA."),
+("DIÁRIO DE OBRA","COM IA","O encarregado manda fotos e áudios pelo celular, e a IA monta o diário de obra e o relatório do dia.","O diário é cobrado em obra pública e quase sempre é preenchido no improviso.","Comece por uma obra: o encarregado manda fotos e áudios pelo WhatsApp.","FOTO E ÁUDIO ENTRAM.","O RELATÓRIO SAI PRONTO."),
 ("PORTAL DO CLIENTE","DA OBRA","O dono da obra acompanha etapas, fotos e pagamentos pelo celular, sem precisar ligar.","Cliente bem informado confia mais, paga em dia e indica a construtora.","Ofereça o portal como diferencial nos orçamentos da sua própria empresa.","O CLIENTE ACOMPANHA","SEM PRECISAR LIGAR."),
 ("GESTÃO DE EQUIPES","E DIÁRIAS","Ponto pelo celular, controle de diárias e pagamento de pedreiros, serventes e empreiteiros.","No interior quase tudo é diária anotada em caderno, e o erro aparece no pagamento.","Comece com o ponto por foto e localização e o fechamento semanal.","QUEM TRABALHOU,","QUANTO RECEBE."),
 ("MARKETPLACE DE","MÁQUINAS PARADAS","Plataforma que conecta quem tem máquina ociosa a quem precisa alugar. Você não precisa ter nenhuma máquina.","Máquinas ficam paradas por semanas, e quem precisa busca em outra cidade.","Cadastre os donos de máquinas da região e cobre uma comissão por locação fechada.","A MÁQUINA PARADA","VIRA RENDA."),
@@ -71,11 +71,11 @@ def pair(n,t,em,oq,pq,cc,h2a,h2b):
     return p1+p2+page3(n)
 
 STEPS={
-1:("DO EDITAL À PROPOSTA","EM 4 PASSOS.",["Você cadastra o edital e a lista de materiais.","Os fornecedores da região recebem e lançam os preços.","O sistema marca o menor preço de cada item.","Você monta a proposta e envia."],"Mensalidade por construtora. O fornecedor entra de graça."),
-2:("VOCÊ NÃO PROCURA MAIS.","O EDITAL TE ACHA.",["Você escolhe as cidades e o tipo de obra.","O sistema vigia os portais das prefeituras todo dia.","A IA lê o edital e resume prazos e exigências.","O alerta chega no seu WhatsApp."],"Assinatura mensal por região monitorada."),
-3:("DA PLANTA AO ORÇAMENTO","EM 4 PASSOS.",["Você envia a planta em PDF.","A IA levanta os quantitativos.","O sistema aplica os preços do SINAPI.","Você revisa e entrega com cronograma."],"Por orçamento avulso ou plano mensal."),
-4:("O PREJUÍZO APARECE","ANTES DO FIM DA OBRA.",["Você cadastra o orçamento previsto da obra.","Lança as compras e os serviços executados.","O sistema mostra o que passou do previsto.","A medição sai pronta para o contratante."],"Mensalidade por obra ativa."),
-5:("O ENCARREGADO FALA.","O DIÁRIO SE ESCREVE.",["O encarregado manda fotos e áudios no WhatsApp.","A IA transcreve e organiza por etapa.","O diário do dia é montado sozinho.","O PDF vai para o cliente ou para o fiscal."],"Mensalidade por obra ou por empresa."),
+1:("DO EDITAL À PROPOSTA","EM 4 PASSOS.",["Você cadastra o edital e a lista de materiais.","Os fornecedores da região recebem e lançam os preços.","O sistema marca o menor preço de cada item.","Você monta a proposta e envia."],"Proposta montada mais rápido, com o menor preço de cada item."),
+2:("VOCÊ NÃO PROCURA MAIS.","O EDITAL TE ACHA.",["Você escolhe as cidades e o tipo de obra.","O sistema vigia os portais das prefeituras todo dia.","A IA lê o edital e resume prazos e exigências.","O alerta chega no seu WhatsApp."],"Nenhum edital da região passa sem você ver."),
+3:("DA PLANTA AO ORÇAMENTO","EM 4 PASSOS.",["Você envia a planta em PDF.","A IA levanta os quantitativos.","O sistema aplica os preços do SINAPI.","Você revisa e entrega com cronograma."],"Orçamento em horas, sem depender de orçamentista."),
+4:("O PREJUÍZO APARECE","ANTES DO FIM DA OBRA.",["Você cadastra o orçamento previsto da obra.","Lança as compras e os serviços executados.","O sistema mostra o que passou do previsto.","A medição sai pronta para o contratante."],"Você vê o prejuízo enquanto ainda dá para corrigir."),
+5:("O ENCARREGADO FALA.","O DIÁRIO SE ESCREVE.",["O encarregado manda fotos e áudios no WhatsApp.","A IA transcreve e organiza por etapa.","O diário do dia é montado sozinho.","O PDF vai para o cliente ou para o fiscal."],"Diário em dia, sem ninguém preencher nada à mão."),
 }
 def page3(n):
     a,b,steps,bill=STEPS[n]
@@ -85,7 +85,7 @@ def page3(n):
     <div class="grow"></div>
     <div class="stp">{li}</div>
     <div class="grow"></div>
-    <div class="bill"><small>COMO COBRAR</small><p>{bill}</p></div>` }},
+    <div class="bill"><small>O QUE SUA EMPRESA GANHA</small><p>{bill}</p></div>` }},
 """
 def part(no, rng, end):
     body=''.join(pair(i+1,*ideas[i]) for i in rng)
@@ -98,7 +98,7 @@ def single(end):
     body=''.join(pair(i+1,*ideas[i]) for i in range(5))
     cover=f"""  {{ html: `<div class="bignum cover10">5</div><div class="grow"></div>{kick("OBRAS E ENGENHARIA")}
     <h1><em class="hero" style="font-size:250px;line-height:1">5 IDEIAS</em><span class="under" style="font-size:88px;line-height:1.05">DE SOFTWARE PARA EMPRESAS DE OBRAS E ENGENHARIA <em>NO INTERIOR.</em></span></h1>
-    <p class="punch">Cada uma em 3 páginas: a ideia, a tela do software e como funciona. Nenhuma precisa de máquina ou equipamento.</p>` }},
+    <p class="punch">Para a sua empresa usar no dia a dia. Cada uma em 3 páginas: a ideia, a tela e como funciona.</p>` }},
 """
     return f"unico: [\n{cover}{body}{end}],\n"
 PLANE='<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M22 3 9.5 13.5M22 3l-7 18-5.5-7.5L2 9.5z"/></svg>'

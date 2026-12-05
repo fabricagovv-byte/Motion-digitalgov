@@ -69,11 +69,15 @@ const PARTS = {
     <h1 style="font-size:84px">FOTO E ÁUDIO ENTRAM. <em>O RELATÓRIO SAI PRONTO.</em></h1>
     <div class="grow"></div><div class="app"><div class="abar"><i></i><i></i><i></i><span>Diário de obra · Hoje, 14/12</span><em>EXEMPLO</em></div><div class="ain"><div class="tlx"><div><b>07:40</b><span>Equipe no local: 6 pessoas</span><em>PONTO</em></div><div><b>09:10</b><span>Clima: sol, sem chuva</span><em>CLIMA</em></div><div><b>10:15</b><span>Concretagem da laje do bloco B</span><em>3 FOTOS</em></div><div><b>15:30</b><span>"Faltou brita, entrega remarcada para amanhã"</span><em>ÁUDIO</em></div></div><div class="afoot"><span><i class="dot"></i>Relatório do dia montado pela IA</span><b class="btn">BAIXAR PDF</b></div></div></div><div class="grow"></div>
     <small class="note">Tela ilustrativa, com dados fictícios.</small>` },
-  { cls: 'end', html: `<div class="grow"></div><div class="kicker"><i></i>CONTINUA</div>
-    <h1 style="font-size:116px">AS IDEIAS 06 A 10 ESTÃO <em>NA PARTE 2.</em></h1>
-    <p>Qual dessas cinco você colocaria em prática? Comenta o número.</p>
+  { cls: 'end share', html: `<div class="kicker"><i></i>COMPARTILHE</div>
+    <h1 style="font-size:104px;margin-bottom:28px">CONHECE ALGUÉM QUE TEM <em>EMPRESA DE OBRAS?</em></h1>
+    <div class="dm"><div class="dmh"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M22 3 9.5 13.5M22 3l-7 18-5.5-7.5L2 9.5z"/></svg><span>Enviar para</span></div>
+      <div class="dmr on"><i>JC</i><div><b>João · Construtora</b><small>tem empresa de obras</small></div><em>ENVIADO</em></div>
+      <div class="dmr"><i>PE</i><div><b>Paulo · Engenheiro</b><small>faz orçamento e medição</small></div><em>ENVIAR</em></div>
+      <div class="bub">Olha a ideia 01: os fornecedores mandam o preço e a gente só escolhe o melhor 👀</div></div>
     <div class="grow"></div>
-    <div class="cta">SALVE E COMPARTILHE<small>com quem trabalha com obras e engenharia no interior.</small></div>` },
+    <div class="how"><div><b>1</b>Toque no <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M22 3 9.5 13.5M22 3l-7 18-5.5-7.5L2 9.5z"/></svg></div><div><b>2</b>Envie para ele</div><div><b>3</b>Comente a ideia favorita</div></div>
+    <p class="sm" style="margin-top:22px">As ideias 06 a 10 estão na parte 2.</p>` },
 ],
 2: [
   { html: `<div class="bignum cover10">10</div><div class="grow"></div><div class="kicker"><i></i>PARTE 2 DE 2 · OBRAS E ENGENHARIA</div>
@@ -129,11 +133,15 @@ const PARTS = {
     <h1 style="font-size:84px">O PROCESSO INTEIRO <em>EM UM SÓ LUGAR.</em></h1>
     <div class="grow"></div><div class="app"><div class="abar"><i></i><i></i><i></i><span>Processo · Rua São João, 88</span><em>EXEMPLO</em></div><div class="ain"><div class="sp"><div class="ok"><i></i><b>Levantamento no local</b><span>Concluído</span></div><div class="ok"><i></i><b>Projeto arquitetônico</b><span>Concluído</span></div><div class="now"><i></i><b>Aprovação na prefeitura</b><span>Em análise</span></div><div class=""><i></i><b>Habite-se</b><span>Aguardando</span></div><div class=""><i></i><b>Averbação no cartório</b><span>Aguardando</span></div></div><div class="afoot"><span><i class="dot warn"></i>2 documentos pendentes</span><b class="btn">VER PRAZOS</b></div></div></div><div class="grow"></div>
     <small class="note">Tela ilustrativa, com dados fictícios.</small>` },
-  { cls: 'end', html: `<div class="grow"></div><div class="kicker"><i></i>AGORA É COM VOCÊ</div>
-    <h1 style="font-size:116px">QUAL DESSAS VOCÊ <em>COLOCARIA EM PRÁTICA?</em></h1>
-    <p>Comenta o número da ideia aqui embaixo. As ideias 01 a 05 estão na parte 1.</p>
+  { cls: 'end share', html: `<div class="kicker"><i></i>COMPARTILHE</div>
+    <h1 style="font-size:104px;margin-bottom:28px">CONHECE ALGUÉM QUE TEM <em>EMPRESA DE OBRAS?</em></h1>
+    <div class="dm"><div class="dmh"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M22 3 9.5 13.5M22 3l-7 18-5.5-7.5L2 9.5z"/></svg><span>Enviar para</span></div>
+      <div class="dmr on"><i>JC</i><div><b>João · Construtora</b><small>tem empresa de obras</small></div><em>ENVIADO</em></div>
+      <div class="dmr"><i>PE</i><div><b>Paulo · Engenheiro</b><small>faz orçamento e medição</small></div><em>ENVIAR</em></div>
+      <div class="bub">Olha a ideia 07: ponto pelo celular e as diárias fechadas no fim da semana 👀</div></div>
     <div class="grow"></div>
-    <div class="cta">SALVE E COMPARTILHE<small>com quem trabalha com obras e engenharia no interior.</small></div>` },
+    <div class="how"><div><b>1</b>Toque no <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M22 3 9.5 13.5M22 3l-7 18-5.5-7.5L2 9.5z"/></svg></div><div><b>2</b>Envie para ele</div><div><b>3</b>Comente a ideia favorita</div></div>
+    <p class="sm" style="margin-top:22px">As ideias 01 a 05 estão na parte 1.</p>` },
 ],
 };
 let N = 0;
@@ -338,6 +346,19 @@ p+p{margin-top:22px}p.punch{font-size:44px;line-height:1.22;letter-spacing:-.8px
 .afoot .dot.warn{background:#ffb02e}
 .tlx div{display:grid;grid-template-columns:90px 1fr auto;gap:14px;align-items:center;padding:16px 4px;border-top:1px solid #ffffff14;font-size:24px}
 .tlx div:first-child{border-top:0}.tlx b{font-family:Anton;font-weight:400;font-size:28px;color:#c6ff2e}.tlx span{color:#fff}
+.share .dm{border:2px solid #ffffff26;border-radius:24px;background:#0b0d10;padding:22px 24px 26px;display:flex;flex-direction:column;gap:14px}
+.dmh{display:flex;align-items:center;gap:14px;color:#c6ff2e;font-size:24px;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding-bottom:6px}
+.dmr{display:flex;align-items:center;gap:18px;padding:12px 4px;border-top:1px solid #ffffff14}
+.dmr i{font-style:normal;width:62px;height:62px;border-radius:50%;background:#1d2228;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#cfd3d8;flex:none}
+.dmr b{display:block;font-size:28px;color:#fff}.dmr small{display:block;font-size:21px;font-weight:500;letter-spacing:0;color:#8a8f96}
+.dmr em{margin-left:auto;font-style:normal;font-family:Anton;font-size:24px;border:2px solid #ffffff38;border-radius:12px;padding:8px 18px;color:#cfd3d8}
+.dmr.on i{background:#c6ff2e;color:#040404}.dmr.on em{background:#c6ff2e;border-color:#c6ff2e;color:#040404}
+.bub{align-self:flex-end;max-width:84%;background:#c6ff2e;color:#040404;font-size:27px;font-weight:650;line-height:1.3;border-radius:24px 24px 6px 24px;padding:18px 24px;margin-top:6px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.how div{display:flex;align-items:center;gap:12px;border:2px solid #ffffff2b;border-radius:18px;padding:18px 16px;font-family:Anton;font-size:30px;line-height:1.1;color:#fff}
+.how div:last-child{background:#c6ff2e;border-color:#c6ff2e;color:#040404}
+.how b{font-family:Inter;font-size:18px;font-weight:800;width:34px;height:34px;border-radius:50%;border:2px solid currentColor;display:flex;align-items:center;justify-content:center;flex:none}
+.how svg{width:30px;height:30px;vertical-align:middle}
 .tlx em{font-style:normal;font-size:15px;font-weight:800;letter-spacing:2px;color:#cfd3d8;border:2px solid #ffffff38;border-radius:999px;padding:4px 12px;white-space:nowrap}
 `;
 const grain = `<svg class="grain" width="1080" height="1350"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>`;

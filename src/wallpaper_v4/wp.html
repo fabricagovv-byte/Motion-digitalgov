@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>V4 · papel de parede</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2)}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-900-normal.woff2);font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}
+#p{position:relative;width:1170px;height:2532px;overflow:hidden;font-family:Inter}
+.x{position:absolute}
+.mk{-webkit-mask:url(v4_mark_white.png) 0 0/100% 100% no-repeat}
+.word{left:0;width:1170px;text-align:center;font-family:Mont;font-weight:900;letter-spacing:6px}
+.tag{left:0;width:1170px;text-align:center;font-weight:700;letter-spacing:14px;font-size:30px}
+</style></head><body><div id="p"></div>
+<script>
+const v = +(new URLSearchParams(location.search).get('v') || 1), p = document.getElementById('p');
+const GOLD = 'linear-gradient(135deg,#F8DC97 0%,#D9A441 40%,#F3CF7E 60%,#9A6B1F 100%)';
+// a parte de cima (relógio da tela de bloqueio) fica livre; a marca fica no centro-baixo
+const mark = (w, y, bg) => `<div class="x mk" style="left:${585 - w / 2}px;top:${y}px;width:${w}px;height:${w * 340 / 630}px;background:${bg}"></div>`;
+let h = '';
+if (v === 1) { // preto com dourado e grade de projeto
+  h = `<div class="x" style="inset:0;background:radial-gradient(circle at 50% 58%,#2A2110 0%,#111216 45%,#08090B 100%)"></div>
+   <div class="x" style="inset:0;background-image:linear-gradient(#D9A44112 1px,transparent 1px),linear-gradient(90deg,#D9A44112 1px,transparent 1px);background-size:117px 117px;-webkit-mask:radial-gradient(circle at 50% 58%,#000 0%,transparent 70%)"></div>
+   <div class="x" style="left:285px;top:1180px;width:600px;height:600px;border-radius:50%;background:radial-gradient(#D9A44133,transparent 65%)"></div>
+   ${mark(560, 1330, GOLD)}
+   <div class="x word" style="top:1700px;font-size:84px;color:#F4F1EA">FÁBRICA<span style="color:#D9A441">GOV</span></div>
+   <div class="x" style="left:435px;top:1830px;width:300px;height:4px;background:#D9A441"></div>
+   <div class="x tag" style="top:1870px;color:#8E8A82">V4 TECNOLOGIA BRASIL</div>`;
+} else if (v === 2) { // dourado cheio com marca escura
+  h = `<div class="x" style="inset:0;background:linear-gradient(160deg,#F3CF7E 0%,#D9A441 45%,#A4731F 100%)"></div>
+   ${Array.from({ length: 9 }, (_, i) => `<div class="x" style="left:${-600 + i * 260}px;top:-200px;width:120px;height:3200px;background:#fff;opacity:.05;transform:rotate(24deg)"></div>`).join('')}
+   ${mark(600, 1330, '#111216')}
+   <div class="x word" style="top:1720px;font-size:86px;color:#111216">FÁBRICAGOV</div>
+   <div class="x tag" style="top:1850px;color:#111216;opacity:.65">V4 TECNOLOGIA BRASIL</div>`;
+} else { // minimal: preto total, marca grande vazada em dourado fino
+  h = `<div class="x" style="inset:0;background:#0B0B0D"></div>
+   ${mark(1500, 1180, 'linear-gradient(180deg,#D9A44122,#D9A44105)').replace('left:-165px', 'left:-165px')}
+   ${mark(420, 1440, GOLD)}
+   <div class="x word" style="top:1700px;font-size:66px;color:#F4F1EA;letter-spacing:10px">FÁBRICAGOV</div>
+   <div class="x tag" style="top:1800px;color:#D9A441;font-size:26px">ALVORADA DE MINAS · MG</div>`;
+}
+p.innerHTML = h;
+Promise.all(['40px Anton', '700 20px Inter', '900 20px Mont'].map(f => document.fonts.load(f))).then(() => setTimeout(() => window.ready = true, 200));
+</script></body></html>
